@@ -1,0 +1,11 @@
+# ignore all logs
+*.log
+
+# ignore pycache files 
+*.pyc
+
+# ignore pycharm related directory 
+.idea/
+
+# ignore venv directory 
+venv/
